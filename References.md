@@ -5,3 +5,17 @@ https://nodejs.org/en/
 https://console.firebase.google.com/u/0/project/burning-heat-9217/analytics/app/android:com.authentication.android/overview
 https://firebase.google.com/docs/database/security/quickstart?authuser=0
 https://docs.expo.io/versions/latest/guides/up-and-running.html
+http://www.thegeekstuff.com/2010/08/bash-shell-builtin-commands
+https://www.androidcentral.com/installing-android-sdk-windows-mac-and-linux-tutorial
+https://askubuntu.com/questions/29589/chmod-ux-versus-chmod-x
+https://developer.android.com/studio/command-line/sdkmanager.html
+https://docs.oracle.com/cd/E60665_01/salescs_gs/OSDMA/bizcard-uc-setup002.htm#OSDMA6713
+https://stackoverflow.com/questions/37943533/how-do-i-add-android-tools-to-my-path-on-mac
+https://docs.expo.io/versions/latest/guides/up-and-running.html
+https://nodejs.org/en/
+https://help.github.com/articles/adding-and-editing-wiki-pages-locally/
+https://stackoverflow.com/questions/44446523/unable-to-load-script-from-assets-index-android-bundle-on-windows
+https://www.howtogeek.com/howto/ubuntu/install-an-rpm-package-on-ubuntu-linux/
+http://www.thegeekstuff.com/2010/07/rpm-command-examples
+http://openmeetings.apache.org/
+https://github.com/expo/expo/labels/project%3A%20xde%2Fexp%2Fxdl
